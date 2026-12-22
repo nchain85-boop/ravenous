@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ravenous Coffee Shop | Cannon Street, Preston city centre</title>
+  <meta name="description" content="Ravenous is a cosy coffee shop at 12 Cannon Street, just off Fishergate in Preston city centre. Breakfast served all day, homemade Preston butter pie, coffee and milkshakes. Eat in or take away.">
+  <meta name="theme-color" content="#3E2F2B">
+  <meta property="og:title" content="Ravenous Coffee Shop, Preston">
+  <meta property="og:description" content="Breakfast served all day, homemade Preston butter pie and velvety hot chocolate on Cannon Street.">
+  <meta property="og:image" content="assets/shopfront.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233E2F2B'/%3E%3Ctext x='32' y='45' font-family='Arial Rounded MT Bold,Arial' font-weight='900' font-size='38' text-anchor='middle' fill='%23F7F2EA'%3ER%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Ravenous Coffee Shop",
+    "image": "assets/shopfront.jpg",
+    "url": "[PLACEHOLDER: live website URL]",
+    "telephone": "+44 1772 887982",
+    "priceRange": "£",
+    "servesCuisine": ["Coffee", "British", "Breakfast", "Sandwiches"],
+    "acceptsReservations": false,
+    "hasMenu": "#menu",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Cannon Street",
+      "addressLocality": "Preston",
+      "addressRegion": "Lancashire",
+      "postalCode": "PR1 3NR",
+      "addressCountry": "GB"
+    },
+    "areaServed": "Preston city centre",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "08:15", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "08:00", "closes": "16:00" }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/people/Ravenous/100063808290007/",
+      "https://twitter.com/12CannonSt"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#menu">Skip to the menu</a>
+
+  <!-- 1. Top utility strip -->
+  <div class="utility">
+    <div class="wrap">
+      <p class="status" id="status" aria-live="polite">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="status-text">Tue–Thu 8:15am–4pm · Fri–Sat 8am–4pm</span>
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Ravenous+Coffee+Shop+12+Cannon+St+Preston+PR1+3NR" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        12 Cannon St, Preston city centre
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="#top" aria-label="Ravenous Coffee Shop, back to top">
+        <b>RAVENOUS</b><span>Coffee Shop</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open site navigation">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#menu">Food &amp; drink</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#find-us">Find us &amp; hours</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Coffee shop · just off Fishergate, Preston</p>
+          <h1 id="hero-title">Ravenous<small>Come in hungry.</small></h1>
+          <p class="lede">Breakfast served all day, homemade Preston butter pie and our velvety hot chocolate, with a friendly face behind the counter.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">See today’s menu</a>
+            <a class="btn btn-ghost" href="#find-us">Visit us</a>
+          </div>
+          <ul class="hero-facts" aria-label="Good to know">
+            <li>Breakfast all day</li>
+            <li>Eat in or take away</li>
+            <li>Veggie &amp; vegan options</li>
+            <li>Tables outside</li>
+          </ul>
+        </div>
+        <figure class="hero-photo">
+          <picture><source srcset="assets/shopfront.webp" type="image/webp"><img src="assets/shopfront.jpg" width="726" height="544" alt="The Ravenous shopfront on Cannon Street: a dark brown sign, a flower-painted window and bright green tables and chairs outside" fetchpriority="high"></picture>
+          <figcaption>Look for the green chairs on Cannon Street.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Menu -->
+    <section class="menu section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="menu-title">Food &amp; drink</h2>
+          <p>Everything’s available to eat in or take away. Take-away prices are a little lower.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Menu sections">
+        <button class="tab" role="tab" id="tab-brews" aria-controls="panel-brews" aria-selected="true" tabindex="0">Brews</button>
+        <button class="tab" role="tab" id="tab-breakfast" aria-controls="panel-breakfast" aria-selected="false" tabindex="-1">Breakfast</button>
+        <button class="tab" role="tab" id="tab-morning" aria-controls="panel-morning" aria-selected="false" tabindex="-1">Morning</button>
+        <button class="tab" role="tab" id="tab-lunch" aria-controls="panel-lunch" aria-selected="false" tabindex="-1">Lunch-ish</button>
+        <button class="tab" role="tab" id="tab-chilled" aria-controls="panel-chilled" aria-selected="false" tabindex="-1">Chilled</button>
+        </div>
+
+      <div class="panel" role="tabpanel" id="panel-brews" aria-labelledby="tab-brews" tabindex="0">
+      <h3 class="sr-only">Brews</h3>
+<p class="panel-intro">Full, skinny or plant-based milk, whichever you prefer.</p>
+      <div class="price-head" aria-hidden="true"><span>Hot drinks</span><span>Drink in</span><span>Take away</span></div>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Americano</span><span class="price"><span class="sr-only">Drink in: </span>£3.50</span><span class="price"><span class="sr-only">Take away: </span>£3.00</span></div>
+          <p class="item-desc">Long espresso, black</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Cappuccino</span><span class="price"><span class="sr-only">Drink in: </span>£3.70</span><span class="price"><span class="sr-only">Take away: </span>£3.20</span></div>
+          <p class="item-desc">Espresso with foamed milk and chocolate</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Latte</span><span class="price"><span class="sr-only">Drink in: </span>£3.70</span><span class="price"><span class="sr-only">Take away: </span>£3.20</span></div>
+          <p class="item-desc">Espresso with milk</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Flat White</span><span class="price"><span class="sr-only">Drink in: </span>£3.70</span><span class="price"><span class="sr-only">Take away: </span>£3.20</span></div>
+          <p class="item-desc">Short espresso with milk</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Mocha</span><span class="price"><span class="sr-only">Drink in: </span>£4.20</span><span class="price"><span class="sr-only">Take away: </span>£3.20</span></div>
+          <p class="item-desc">Espresso, milk, chocolate syrup, whipped cream</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Tea</span><span class="price"><span class="sr-only">Drink in: </span>£3.00</span><span class="price"><span class="sr-only">Take away: </span>£2.50</span></div>
+          <p class="item-desc">Breakfast, Earl Grey or green</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Herbal Fruit Teas</span><span class="price"><span class="sr-only">Drink in: </span>£3.00</span><span class="price"><span class="sr-only">Take away: </span>£2.50</span></div>
+          <p class="item-desc">Camomile, peppermint, lemon &amp; ginger, mixed berries. Ask about specials</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Scrummy Velvety Hot Chocolate</span><span class="price"><span class="sr-only">Drink in: </span>£4.50</span><span class="price"><span class="sr-only">Take away: </span>£4.00</span></div>
+          <p class="item-desc">Our famous velvety hot chocolate, topped with marshmallows and cream</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Horlicks</span><span class="price"><span class="sr-only">Drink in: </span>£4.00</span><span class="price"><span class="sr-only">Take away: </span>£3.00</span></div>
+          <p class="item-desc">Malted milk with cinnamon</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Go Large</span><span class="price"><span class="sr-only">Drink in: </span>+£1.00</span><span class="price na"></span></div>
+          <p class="item-desc">Any drink</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Syrup Shots</span><span class="price"><span class="sr-only">Drink in: </span>+£1.00</span><span class="price na"></span></div>
+          <p class="item-desc">Vanilla, gingerbread, hazelnut, amaretto, cherry, caramel, chocolate. Ask about seasonal flavours</p>
+        </li>
+      </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-breakfast" aria-labelledby="tab-breakfast" tabindex="0" hidden>
+      <h3 class="sr-only">Breakfast</h3>
+<p class="panel-intro">Served all day.</p>
+      <div class="price-head" aria-hidden="true"><span>Breakfast</span><span>Eat in</span><span>Take away</span></div>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Mega Breakfast</span><span class="price"><span class="sr-only">Eat in: </span>£13.50</span><span class="price"><span class="sr-only">Take away: </span>£12.50</span></div>
+          <p class="item-desc">2 bacon, 2 sausage, 2 eggs, tomato, beans, mushrooms, black pudding, 2 hash browns and 2 toast</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Full English</span><span class="price"><span class="sr-only">Eat in: </span>£9.50</span><span class="price"><span class="sr-only">Take away: </span>£8.50</span></div>
+          <p class="item-desc">2 bacon, 2 sausage, 2 eggs, tomato, beans and 2 toast</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Small Full English</span><span class="price"><span class="sr-only">Eat in: </span>£7.50</span><span class="price"><span class="sr-only">Take away: </span>£6.50</span></div>
+          <p class="item-desc">1 bacon, 1 sausage, 1 egg, tomato, beans and 1 toast</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Full Veggie or Vegan Breakfast<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr><abbr class="tag vg" title="Vegan">VG</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£9.50</span><span class="price"><span class="sr-only">Take away: </span>£8.50</span></div>
+          <p class="item-desc">2 sausage, 2 hash browns, 2 eggs (veggie), vegan black pudding, tomato, beans, mushrooms and 2 toast</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Small Full Veggie or Vegan Breakfast<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr><abbr class="tag vg" title="Vegan">VG</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£7.50</span><span class="price"><span class="sr-only">Take away: </span>£6.50</span></div>
+          <p class="item-desc">1 sausage, 1 hash brown, 1 egg (veggie), vegan black pudding, tomato, beans, mushrooms and 1 toast</p>
+        </li>
+      </ul>
+      <h3 class="menu-sub">Breakfast barms</h3>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Bacon Barm</span><span class="price"><span class="sr-only">Eat in: </span>£5.50</span><span class="price"><span class="sr-only">Take away: </span>£4.50</span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Egg Barm</span><span class="price"><span class="sr-only">Eat in: </span>£5.50</span><span class="price"><span class="sr-only">Take away: </span>£4.50</span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Sausage Barm</span><span class="price"><span class="sr-only">Eat in: </span>£5.50</span><span class="price"><span class="sr-only">Take away: </span>£4.50</span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Vegan Sausage Barm<span class="tags"><abbr class="tag vg" title="Vegan">VG</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£5.50</span><span class="price"><span class="sr-only">Take away: </span>£4.50</span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Make it a baton</span><span class="price"><span class="sr-only">Eat in: </span>+£1.00</span><span class="price"><span class="sr-only">Take away: </span>+£1.00</span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Extras</span><span class="price"><span class="sr-only">Eat in: </span>+£1.50</span><span class="price"><span class="sr-only">Take away: </span>+£1.00</span></div>
+          <p class="item-desc">Bacon, egg, sausage, vegan sausage, mushrooms, black pudding, vegan black pudding, hash brown</p>
+        </li>
+      </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-morning" aria-labelledby="tab-morning" tabindex="0" hidden>
+      <h3 class="sr-only">Morning</h3>
+<p class="panel-intro">Toast, eggs and something warm to start the day.</p>
+      <div class="price-head" aria-hidden="true"><span>Morning</span><span>Eat in</span><span>Take away</span></div>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Handcut Toast, Toasted Teacake or Crumpets<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£3.50</span><span class="price"><span class="sr-only">Take away: </span>£3.00</span></div>
+          <p class="item-desc">Granary, wholemeal or white</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Add jam, marmalade, honey or peanut butter</span><span class="price"><span class="sr-only">Eat in: </span>+£1.00</span><span class="price"><span class="sr-only">Take away: </span>+£0.50</span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Porridge or Muesli</span><span class="price"><span class="sr-only">Eat in: </span>£5.50</span><span class="price"><span class="sr-only">Take away: </span>£4.50</span></div>
+          <p class="item-desc">Topped with fruit, yogurt and honey</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Eggs Benedict</span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">Toasted muffin, 2 poached eggs, ham and hollandaise</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Eggs Royale</span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">Toasted muffin, smoked salmon, 2 poached eggs and hollandaise</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Smashed Avocado</span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">On toast with 2 poached eggs</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Omelette</span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">Three-egg omelette with your choice of fillings</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Scrambled or Poached Egg on Toast</span><span class="price"><span class="sr-only">Eat in: </span>£7.00</span><span class="price"><span class="sr-only">Take away: </span>£6.50</span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Add smoked salmon, or cheese and spinach</span><span class="price"><span class="sr-only">Eat in: </span>+£2.00</span><span class="price na"></span></div>
+        </li>
+      </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-lunch" aria-labelledby="tab-lunch" tabindex="0" hidden>
+      <h3 class="sr-only">Lunch-ish</h3>
+<p class="panel-intro">Soups, salads, toasties and a proper Preston butter pie.</p>
+      <div class="price-head" aria-hidden="true"><span>Lunch</span><span>Eat in</span><span>Take away</span></div>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Soup of the Day<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£6.00</span><span class="price"><span class="sr-only">Take away: </span>£5.00</span></div>
+          <p class="item-desc">With wholemeal, granary or white bread</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Soup and Sandwich<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£9.50</span><span class="price na"><span class="sr-only">Take away: not available</span><span aria-hidden="true">–</span></span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Traditional Preston Butter Pie<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">Homemade, with potatoes, onions and butter under a shortcrust pastry lid, served with beans</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Bruschetta<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£7.50</span><span class="price na"><span class="sr-only">Take away: not available</span><span aria-hidden="true">–</span></span></div>
+          <p class="item-desc">Toasted bread, tomato, garlic, onion and pesto, with feta or mozzarella</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Greek Salad<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">Salad leaves, tomato, cucumber, olives, feta and balsamic vinegar</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Chicken and Bacon Salad</span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">Chicken, bacon, salad leaves, tomato and cucumber with honey &amp; mustard dressing</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Caesar Salad<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£8.00</span></div>
+          <p class="item-desc">Salad leaves, croutons and parmesan with Caesar dressing</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Add chicken</span><span class="price"><span class="sr-only">Eat in: </span>+£2.00</span><span class="price na"><span class="sr-only">Take away: not available</span><span aria-hidden="true">–</span></span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Veggie Mezze<span class="tags"><abbr class="tag" title="Vegetarian">V</abbr></span></span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price na"><span class="sr-only">Take away: not available</span><span aria-hidden="true">–</span></span></div>
+          <p class="item-desc">Hummous, olives, salsa and feta, served with a baguette</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Toasties, Paninis and Baguettes</span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£6.00</span></div>
+          <p class="item-desc">Cheese · vegan cheese · ham and cheese · tuna and cheese melt · chorizo, mozzarella and sun-dried tomatoes · BLT · chicken, bacon and avocado</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Oven-Baked Jacket Potatoes</span><span class="price"><span class="sr-only">Eat in: </span>£9.00</span><span class="price"><span class="sr-only">Take away: </span>£6.50</span></div>
+          <p class="item-desc">With salad. Cheese · vegan cheese · beans · tuna and red onion · chilli and soured cream</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Extra cheese</span><span class="price"><span class="sr-only">Eat in: </span>+£1.00</span><span class="price na"><span class="sr-only">Take away: not available</span><span aria-hidden="true">–</span></span></div>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Cold Sandwiches and Barms</span><span class="price"><span class="sr-only">Eat in: </span>£8.00</span><span class="price"><span class="sr-only">Take away: </span>£5.50</span></div>
+          <p class="item-desc">Cheddar · ham · tuna mayo · chicken &amp; stuffing · vegan cheddar</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Add salad</span><span class="price"><span class="sr-only">Eat in: </span>+£1.00</span><span class="price"><span class="sr-only">Take away: </span>+£0.50</span></div>
+        </li>
+      </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-chilled" aria-labelledby="tab-chilled" tabindex="0" hidden>
+      <h3 class="sr-only">Chilled</h3>
+<p class="panel-intro">Milkshakes, smoothies and cold drinks.</p>
+      <div class="price-head" aria-hidden="true"><span>Cold drinks</span><span>Drink in</span><span>Take away</span></div>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Malted Ice Cream Milkshakes</span><span class="price"><span class="sr-only">Drink in: </span>£4.50</span><span class="price"><span class="sr-only">Take away: </span>£4.00</span></div>
+          <p class="item-desc">Vanilla, strawberry, chocolate or banana, blended with milk, ice cream and malt</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Smoothies</span><span class="price"><span class="sr-only">Drink in: </span>£4.50</span><span class="price"><span class="sr-only">Take away: </span>£4.00</span></div>
+          <p class="item-desc">Strawberry yogurt &amp; apple juice · banana yogurt &amp; apple juice · mixed berry yogurt &amp; cranberry juice · watermelon yogurt &amp; cranberry juice</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Iced Coffee or Iced Chocolate</span><span class="price"><span class="sr-only">Drink in: </span>£4.50</span><span class="price"><span class="sr-only">Take away: </span>£4.00</span></div>
+          <p class="item-desc">Blended with ice, served with cream and your choice of syrup</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Iced Tea</span><span class="price"><span class="sr-only">Drink in: </span>£4.50</span><span class="price"><span class="sr-only">Take away: </span>£4.00</span></div>
+          <p class="item-desc">Ask about seasonal flavours</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Fruit Juice</span><span class="price"><span class="sr-only">Drink in: </span>£3.50</span><span class="price"><span class="sr-only">Take away: </span>£3.00</span></div>
+          <p class="item-desc">Orange, apple or cranberry</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Mineral Water</span><span class="price"><span class="sr-only">Drink in: </span>£2.50</span><span class="price"><span class="sr-only">Take away: </span>£2.00</span></div>
+          <p class="item-desc">Sparkling or still</p>
+        </li>
+        <li class="menu-item">
+          <div class="item-top"><span class="item-name">Pop Cans</span><span class="price"><span class="sr-only">Drink in: </span>£2.50</span><span class="price"><span class="sr-only">Take away: </span>£2.00</span></div>
+          <p class="item-desc">Coke, Diet Coke, lemonade, dandelion &amp; burdock, ginger beer and others</p>
+        </li>
+      </ul>
+      </div>
+
+        <div class="menu-notes">
+          <p><strong>Dietary tags:</strong> <abbr class="tag" title="Vegetarian">V</abbr> vegetarian, <abbr class="tag vg" title="Vegan">VG</abbr> vegan. The printed menu marks these dishes (VE). <span class="ph">[PLACEHOLDER: confirm V / VG tags and add GF items]</span></p>
+          <p>Allergies? Please ask before you order. <span class="ph">[PLACEHOLDER: allergen statement and gluten-free options]</span></p>
+          <p>Cakes, cookies, croissants, muffins and pastries on the counter change daily. <span class="ph">[PLACEHOLDER: today’s bakes and prices]</span></p>
+        </div>
+
+        <div class="counter" aria-label="From the kitchen">
+          <figure>
+            <picture><source srcset="assets/eggs-royale.webp" type="image/webp"><img src="assets/eggs-royale.jpg" width="726" height="968" loading="lazy" alt="Eggs Royale: smoked salmon and poached eggs on a toasted muffin with hollandaise and pea shoots"></picture>
+            <figcaption>Eggs Royale</figcaption>
+          </figure>
+          <figure>
+            <picture><source srcset="assets/porridge.webp" type="image/webp"><img src="assets/porridge.jpg" width="726" height="968" loading="lazy" alt="Porridge topped with banana, blueberries, raisins, walnuts, chia seeds and yogurt"></picture>
+            <figcaption>Porridge with fruit &amp; yogurt</figcaption>
+          </figure>
+          <figure>
+            <picture><source srcset="assets/milkshake.webp" type="image/webp"><img src="assets/milkshake.jpg" width="726" height="968" loading="lazy" alt="A Ravenous milkshake in a branded cup with a green striped paper straw"></picture>
+            <figcaption>Malted milkshake</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-copy">
+          <div class="section-head">
+            <h2 id="about-title">A proper local café</h2>
+          </div>
+          <p>Ravenous is a small, friendly coffee shop on Cannon Street, tucked just off Fishergate in the middle of Preston. Pull up a chair inside among the duck-egg walls and teapots on the shelf, or grab one of the bright green tables out front when the sun’s out.</p>
+          <p>The food is the café cooking you actually want: big breakfasts served all day (with veggie and vegan versions), homemade Preston butter pie, soups, toasties and salads. Have your coffee with full, skinny or plant-based milk. <span class="ph">[PLACEHOLDER: a line about who runs Ravenous and how long you’ve been on Cannon Street]</span></p>
+        </div>
+        <div class="gallery">
+          <figure class="wide">
+            <picture><source srcset="assets/interior.webp" type="image/webp"><img src="assets/interior.jpg" width="726" height="544" loading="lazy" alt="Inside Ravenous: duck-egg blue walls, white panelling, wooden tables and chalkboard signs"></picture>
+          </figure>
+          <figure>
+            <picture><source srcset="assets/cappuccino.webp" type="image/webp"><img src="assets/cappuccino.jpg" width="726" height="968" loading="lazy" alt="A cappuccino dusted with chocolate in a wide white cup"></picture>
+          </figure>
+          <figure>
+            <picture><source srcset="assets/chocolate-cake.webp" type="image/webp"><img src="assets/chocolate-cake.jpg" width="726" height="908" loading="lazy" alt="A two-layer chocolate cake with piped chocolate buttercream"></picture>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Find us & hours -->
+    <section class="find section" id="find-us" aria-labelledby="find-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="find-title">Find us &amp; hours</h2>
+        </div>
+        <div class="find-grid">
+          <div class="card">
+            <h3>Opening hours</h3>
+            <table class="hours" id="hours">
+              <caption class="sr-only">Weekly opening hours</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Monday</th><td class="closed">Closed</td></tr>
+                <tr data-day="2"><th scope="row">Tuesday</th><td>8:15am – 4pm</td></tr>
+                <tr data-day="3"><th scope="row">Wednesday</th><td>8:15am – 4pm</td></tr>
+                <tr data-day="4"><th scope="row">Thursday</th><td>8:15am – 4pm</td></tr>
+                <tr data-day="5"><th scope="row">Friday</th><td>8am – 4pm</td></tr>
+                <tr data-day="6"><th scope="row">Saturday</th><td>8am – 4pm</td></tr>
+                <tr data-day="0"><th scope="row">Sunday</th><td class="closed">Closed</td></tr>
+              </tbody>
+            </table>
+            <p class="item-desc">Bank holiday and Christmas hours may differ. <span class="ph">[PLACEHOLDER: holiday hours]</span></p>
+          </div>
+
+          <div class="map-wrap">
+            <iframe class="map" title="Map showing Ravenous at 12 Cannon Street, Preston" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Ravenous%2C%2012%20Cannon%20St%2C%20Preston%20PR1%203NR&amp;z=17&amp;output=embed"></iframe>
+            <div class="card">
+              <address class="address">
+                <strong>Ravenous Coffee Shop</strong><br>
+                12 Cannon Street, Preston PR1 3NR
+              </address>
+              <ul class="info-list">
+                <li><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M10 21l2-6 3 3v3M8 12l2-4 4 1 2 3h3M10 8l-2 6"/></svg></span><span>Just off Fishergate in the city centre, a short walk from Preston railway station.</span></li>
+                <li><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17v2M18 17v2M4 13l2-5h12l2 5v4H4z"/><circle cx="8" cy="14" r=".5"/><circle cx="16" cy="14" r=".5"/></svg></span><span><span class="ph">[PLACEHOLDER: nearest car park or parking tip]</span></span></li>
+                <li><span class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><a href="tel:+441772887982">01772 887982</a></span></li>
+              </ul>
+              <p class="social-label">Follow along</p>
+              <ul class="social">
+                <li><a href="https://www.facebook.com/people/Ravenous/100063808290007/" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://twitter.com/12CannonSt" target="_blank" rel="noopener">X @12CannonSt</a></li>
+                <li><span class="ph">[PLACEHOLDER: Instagram handle]</span></li>
+              </ul>
+              <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ravenous+Coffee+Shop+12+Cannon+St+Preston+PR1+3NR" target="_blank" rel="noopener">Get directions</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Ravenous Coffee Shop · 12 Cannon Street, Preston PR1 3NR</p>
+      <p><span class="ph">[PLACEHOLDER: privacy notice and allergen policy link]</span></p>
+      <p class="credit">Concept preview built for Ravenous. Menu and prices taken from the printed menu; hours from public listings.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile action bar -->
+  <nav class="action-bar" aria-label="Quick actions">
+    <a class="dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ravenous+Coffee+Shop+12+Cannon+St+Preston+PR1+3NR" target="_blank" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+      Get directions
+    </a>
+    <a class="call" href="tel:+441772887982">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      Call us
+    </a>
+  </nav>
+
+  <script>
+  (function () {
+    // Opening hours in minutes after midnight, keyed by day (0 = Sunday)
+    var HOURS = { 0: null, 1: null, 2: [495, 960], 3: [495, 960], 4: [495, 960], 5: [480, 960], 6: [480, 960] };
+    var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+    function fmt(m) {
+      var h = Math.floor(m / 60), min = m % 60, ap = h >= 12 ? 'pm' : 'am';
+      h = h % 12 || 12;
+      return h + (min ? ':' + String(min).padStart(2, '0') : '') + ap;
+    }
+
+    // Current day and time in Preston, whatever the visitor's device is set to
+    function nowInPreston() {
+      var parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Europe/London', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+      }).formatToParts(new Date());
+      var o = {};
+      parts.forEach(function (p) { o[p.type] = p.value; });
+      return { day: DAYS.indexOf(o.weekday), mins: (parseInt(o.hour, 10) % 24) * 60 + parseInt(o.minute, 10) };
+    }
+
+    function nextOpening(day) {
+      for (var i = 1; i <= 7; i++) {
+        var d = (day + i) % 7;
+        if (HOURS[d]) return (i === 1 ? 'tomorrow' : DAYS[d]) + ' at ' + fmt(HOURS[d][0]);
+      }
+      return '';
+    }
+
+    function updateStatus() {
+      var n = nowInPreston(), today = HOURS[n.day];
+      var el = document.getElementById('status'), txt = document.getElementById('status-text');
+      el.classList.remove('is-open', 'is-closed');
+      if (today && n.mins >= today[0] && n.mins < today[1]) {
+        el.classList.add('is-open');
+        txt.innerHTML = '<strong>Open now</strong> · today ' + fmt(today[0]) + '–' + fmt(today[1]);
+      } else if (today && n.mins < today[0]) {
+        el.classList.add('is-closed');
+        txt.innerHTML = '<strong>Opens today at ' + fmt(today[0]) + '</strong> · until ' + fmt(today[1]);
+      } else {
+        el.classList.add('is-closed');
+        txt.innerHTML = '<strong>Closed now</strong> · opens ' + nextOpening(n.day);
+      }
+      var rows = document.querySelectorAll('#hours tr');
+      rows.forEach(function (r) {
+        var isToday = Number(r.getAttribute('data-day')) === n.day;
+        r.classList.toggle('today', isToday);
+        if (isToday) r.setAttribute('aria-current', 'date'); else r.removeAttribute('aria-current');
+      });
+    }
+    updateStatus();
+    setInterval(updateStatus, 60000);
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav
+    var toggle = document.querySelector('.nav-toggle'), nav = document.getElementById('site-nav');
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? 'Close site navigation' : 'Open site navigation');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) { toggle.click(); toggle.focus(); }
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') { nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false'); toggle.setAttribute('aria-label', 'Open site navigation'); }
+    });
+
+    // Menu tabs (arrow keys move between tabs)
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    function select(tab, focus, silent) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', on);
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      if (focus) tab.focus();
+      if (!silent && history.replaceState) history.replaceState(null, '', '#' + tab.id.replace('tab-', 'menu-'));
+      if (!silent) tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+        if (j === null) return;
+        e.preventDefault();
+        select(tabs[(j + tabs.length) % tabs.length], true);
+      });
+    });
+
+    // Morning visitors see breakfast first; otherwise brews
+    // Deep links like #menu-chilled open that tab; otherwise breakfast before 11:30, brews after
+    var fromHash = location.hash.indexOf('#menu-') === 0 && document.getElementById('tab-' + location.hash.slice(6));
+    if (fromHash) { select(fromHash, false, true); document.getElementById('menu').scrollIntoView(); }
+    else if (nowInPreston().mins < 690) select(document.getElementById('tab-breakfast'), false, true);
+  })();
+  </script>
+</body>
+</html>
