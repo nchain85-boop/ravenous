@@ -360,3 +360,11 @@ section { scroll-margin-top: 72px; }
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
+
+/* Concept preview banner: delete with the banner markup when going live */
+.concept-banner {
+  margin: 0; padding: .5rem 1.25rem; text-align: center;
+  background: #FFF3B0; color: #5A4300; font-size: .88rem; font-weight: 600;
+  border-bottom: 1px solid #C9A400;
+}
+.concept-banner a { color: inherit; }
