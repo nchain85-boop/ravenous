@@ -66,16 +66,6 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin: 0; }
 
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
-.ph {
-  background: #FFF3B0;
-  color: #5A4300;
-  border: 1px dashed #C9A400;
-  border-radius: 4px;
-  padding: 0 .3em;
-  font-size: .92em;
-  font-weight: 500;
-}
-
 /* ---------- Utility strip ---------- */
 .utility {
   background: var(--brand-deep);
@@ -334,7 +324,6 @@ section { scroll-margin-top: 72px; }
 .site-footer p { margin: 0; }
 .site-footer .credit { opacity: .7; font-size: .85rem; }
 .site-footer a { color: var(--on-dark-hi); }
-.site-footer .ph { font-size: .85rem; }
 
 /* ---------- Mobile action bar ---------- */
 .action-bar {

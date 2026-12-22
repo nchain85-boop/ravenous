@@ -12,6 +12,6 @@ A mobile-first, single-page concept site for Ravenous, 12 Cannon Street, Preston
 No build step. Drag the folder onto Netlify or Cloudflare Pages, or enable GitHub Pages on the `main` branch.
 
 ## Before going live
-Search the page for `[PLACEHOLDER:` and replace each one with confirmed details (dietary tags, allergens, parking, Instagram, holiday hours, privacy note, site URL).
+Confirm with the owner: the V / VG tags (the printed menu marks dishes "(VE)"), the allergen and gluten-free wording, the parking tip and holiday hours. Then remove the concept banner and the `robots` noindex tag (and `robots.txt`), and add the live URL to the JSON-LD.
 
 Menu and prices come from the printed menu. Opening hours come from public listings (Visit Preston, Wanderlog) and should be confirmed with the owner.
